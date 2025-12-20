@@ -7,7 +7,7 @@
 ## Install
 
 ```fish
-fisher install 0xsot/ctw.fish
+fisher install borngraced/ctw.fish
 ```
 
 Or clone to `~/.config/fish/functions/`
